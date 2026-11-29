@@ -2,7 +2,7 @@
   "login": "TuanKhai1210",
   "level": 8,
   "overall": "A",
-  "overallPercentile": 0.8984495031005131,
+  "overallPercentile": 0.8985125679174036,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 154,
+      "value": 155,
       "rank": "B",
-      "percentile": 0.7689616507643852
+      "percentile": 0.7702212513317297
     },
     {
       "code": "AGI",
@@ -48,15 +48,7 @@
       "percentile": 0.7154979269401185
     }
   ],
-  "events": [
-    {
-      "kind": "stat",
-      "subject": "CHA",
-      "from": "B",
-      "to": "C",
-      "at": "2026-11-22T22:26:05.851Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -76,7 +68,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 154
+      "value": 155
     },
     {
       "id": "unbroken",
@@ -96,7 +88,7 @@
     {
       "id": "weekend-warrior",
       "tier": 2,
-      "value": 33
+      "value": 32
     },
     {
       "id": "gate-opener",
@@ -116,7 +108,7 @@
     {
       "id": "healer",
       "tier": 1,
-      "value": 16
+      "value": 17
     },
     {
       "id": "polyglot",
@@ -151,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 108
+      "value": 110
     },
     {
       "id": "daily-grinder",
@@ -186,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-29",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-11-22",
         "cleared": 0,
@@ -253,5 +250,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-11-22T22:26:05.851Z"
+  "syncedAt": "2026-11-29T23:06:00.672Z"
 }
