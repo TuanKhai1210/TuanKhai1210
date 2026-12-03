@@ -6,7 +6,7 @@ My recent projects combine Python backend development and computer vision.
 
 [Portfolio](https://tuankhai1210.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/khai-ta-tuan-11a945414/) · [Email](mailto:tuankhaina1210@gmail.com)
 
-[Project repositories](https://github.com/TuanKhai1210?tab=repositories&type=source) · [Fork directory](https://github.com/TuanKhai1210/TuanKhai1210/blob/main/FORKS.md)
+[Project repositories](https://github.com/TuanKhai1210?tab=repositories&type=source) · [Learning paths and capstones](https://github.com/TuanKhai1210/TuanKhai1210/blob/main/FORKS.md#learning-paths) · [Fork directory](https://github.com/TuanKhai1210/TuanKhai1210/blob/main/FORKS.md)
 
 ## Selected work
 

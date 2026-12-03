@@ -4,6 +4,13 @@
 
 [Machine learning](#machine-learning-and-computer-vision) · [Language models](#language-models-and-ai-agents) · [Security operations](#security-operations-and-forensics) · [Cybersecurity projects](#cybersecurity-projects-and-study-materials) · [Developer tools](#developer-tools-and-general-references)
 
+## Learning paths
+
+| Path | Sources | Capstone |
+| --- | --- | --- |
+| [SOC investigation](learning-paths/soc-investigation.md) | Wazuh, Sigma, Incident-Playbook | Hand off a Windows audit-log investigation with a timeline and a decision for each host. |
+| [Model evaluation](learning-paths/model-evaluation.md) | Dive into Deep Learning, Made With ML, Deep Learning Benchmark Suite | Compare a linear classifier and a CNN on the same 10,000 images and explain which mistakes changed. |
+
 ## Machine learning and computer vision
 
 - [AI-Expert-Roadmap](https://github.com/TuanKhai1210/AI-Expert-Roadmap)
