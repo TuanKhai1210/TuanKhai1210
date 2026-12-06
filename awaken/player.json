@@ -2,7 +2,7 @@
   "login": "TuanKhai1210",
   "level": 8,
   "overall": "A",
-  "overallPercentile": 0.8985125679174036,
+  "overallPercentile": 0.8986375079812948,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 155,
+      "value": 157,
       "rank": "B",
-      "percentile": 0.7702212513317297
+      "percentile": 0.7727053009137045
     },
     {
       "code": "AGI",
@@ -68,7 +68,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 155
+      "value": 157
     },
     {
       "id": "unbroken",
@@ -93,7 +93,7 @@
     {
       "id": "gate-opener",
       "tier": 3,
-      "value": 68
+      "value": 69
     },
     {
       "id": "raider",
@@ -112,8 +112,8 @@
     },
     {
       "id": "polyglot",
-      "tier": 2,
-      "value": 5
+      "tier": 1,
+      "value": 4
     },
     {
       "id": "star-collector",
@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 110
+      "value": 112
     },
     {
       "id": "daily-grinder",
@@ -163,7 +163,7 @@
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 5
+      "value": 6
     },
     {
       "id": "escape-artist",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-06",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 0,
@@ -234,6 +239,7 @@
     "bestRun": 1,
     "questsDone": 10,
     "bosses": [
+      "2026-11-30",
       "2026-11-16",
       "2026-10-26",
       "2026-10-19",
@@ -250,5 +256,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-11-29T23:06:00.672Z"
+  "syncedAt": "2026-12-06T23:17:10.261Z"
 }
